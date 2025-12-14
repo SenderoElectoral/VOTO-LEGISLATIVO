@@ -1,0 +1,5 @@
+{
+  "name": "Sistema Legislativo RPG",
+  "description": "Sistema de votación ficticio para rol, con gestión de escaños y visualización en tiempo real.",
+  "requestFramePermissions": []
+}
